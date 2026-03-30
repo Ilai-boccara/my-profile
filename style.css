@@ -1,0 +1,137 @@
+body {
+  background-color: #393E46;
+  color:rgb(50,50,50);
+  font-family: "Lora", serif;
+  font-size: 17px;
+}
+h1, h2, h3{
+	font-family: "Roboto", sans-serif;
+}
+h1 {
+	color:#E0D9D9;
+	font-family: "Roboto", sans-serif;
+	font-weight: 900;
+	letter-spacing: 10px;
+	font-size: 32px;
+}
+h2 {
+	color: #E0D9D9;
+	font-family: "Roboto", sans-serif;
+	font-size: 24px;
+	font-weight: lighter;
+	font-weight: 300;
+}
+p{
+	color: #DCD7C9;
+}
+
+a {
+	text-decoration: none;
+	color:#E0D9D9 ;
+	font-weight: 600;
+	font-size: 16px;
+}
+
+
+
+div {
+
+background: #393E46; 
+padding: 60px; 
+margin: 50px;
+box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+border-radius: 4px;"
+
+}
+.profile-card {
+  background: #222831; 
+  padding: 60px; 
+  margin: 50px auto; 
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+  border-radius: 4px;
+  text-align: center;
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+
+.img-circle {
+  border-radius: 50%;
+  width: 200px; /* Tu peux ajuster la taille ici */
+  height: 200px;
+  object-fit: cover;
+  border: 5px solid #222831;
+}
+
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .container {
+    width: 700px;
+  }
+}
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .container {
+    width: 500px;
+  }
+}
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 300px;
+  }
+}
+
+.btn-black {
+  background-color: #222831;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block; /* Très important pour un bouton */
+  margin-top: 20px;
+}
+
+.btn-black:hover {
+  background-color: black;
+  color: white;
+}
+
+.list-inline {
+	list-style: none;
+	padding-left:0px;
+}
+
+.list-inline li{
+display: inline;
+padding: 0 10px;
+}
+
+
+.list-inline i:hover {
+	color: rgb(230,230,230);
+}
+
+#introduction p{
+margin-bottom:;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
